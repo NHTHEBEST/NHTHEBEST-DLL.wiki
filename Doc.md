@@ -60,7 +60,7 @@ namespace Code
     }
 }
 ```
-### VB & C# Complier **BETA**:
+### VB & C# Complier **_BETA_**:
 ``` csharp
 namespace Code 
 {
